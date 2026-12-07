@@ -1,0 +1,9 @@
+# /MyDentist DHA/
+
+Canonical Origin: https://haseeb-demo.github.io/mydentist-dha
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/mydentist-dha/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/mydentist-dha/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/mydentist-dha/robots.txt): Crawler rules and permissions.
